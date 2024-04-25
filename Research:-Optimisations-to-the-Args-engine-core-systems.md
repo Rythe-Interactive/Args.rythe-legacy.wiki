@@ -1,4 +1,4 @@
-[Download link](https://github.com/18b56b38-10d5-457e-9b57-619d09e572dd)
+[Download link](https://github.com/Rythe-Interactive/Args.legion-legacy/blob/Master/Team%20Docs/Optimisations_to_the_Args_engine_core_systems.pdf)
 
 ![page 1](https://media.githubusercontent.com/media/Rythe-Interactive/Args.legion-legacy/Master/Team%20Docs/Research_results-01.png)
 ![page 2](https://media.githubusercontent.com/media/Rythe-Interactive/Args.legion-legacy/Master/Team%20Docs/Research_results-03.png)
@@ -10,4 +10,4 @@
 ![page 8](https://media.githubusercontent.com/media/Rythe-Interactive/Args.legion-legacy/Master/Team%20Docs/Research_results-09.png)
 ![page 9](https://media.githubusercontent.com/media/Rythe-Interactive/Args.legion-legacy/Master/Team%20Docs/Optimisations_to_the_Args_engine_core_systems-10.png)
 
-[Download link](https://github.com/18b56b38-10d5-457e-9b57-619d09e572dd)
+[Download link](https://github.com/Rythe-Interactive/Args.legion-legacy/blob/Master/Team%20Docs/Optimisations_to_the_Args_engine_core_systems.pdf)
